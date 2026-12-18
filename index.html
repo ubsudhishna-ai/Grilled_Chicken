@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍗</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍗%3C/text%3E%3C/svg%3E">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -21,7 +21,7 @@
     <div class="bg-grid"></div>
   </div>
 
-  <dialog id="builderModal" class="builder-modal" role="dialog" aria-labelledby="builder-title" aria-modal="true">
+  <dialog id="builderModal" class="builder-modal" role="dialog" aria-labelledby="builder-title" aria-modal="true" open>
     <div class="modal-content builder-content">
       <header class="builder-header">
         <div class="builder-logo" aria-hidden="true">🍗</div>
@@ -41,3 +41,195 @@
             <label class="option-card" data-value="tender"><input type="radio" name="cut" value="tender"><div class="option-visual"><span class="option-emoji">🍗</span><div class="option-glow"></div></div><div class="option-info"><h4>Tenders/Strips</h4><p>Ultra-fast, kid-friendly</p></div><div class="option-meta"><span class="meta-tag">6-8 min</span><span class="meta-tag">Very lean</span></div><div class="option-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div></label>
           </div>
         </fieldset>
+
+        <fieldset class="builder-step" data-step="2">
+          <legend class="step-legend"><span class="step-number">2</span><span class="step-title-text">Flavor Profile</span></legend>
+          
+          <div class="pref-group">
+            <label class="pref-label">
+              <span>Primary Flavor</span>
+              <select name="flavor" id="flavorSelect">
+                <option value="herb-garlic" selected>Herb & Garlic (Classic)</option>
+                <option value="lemon-herb">Lemon & Herb (Bright)</option>
+                <option value="smoky-bbq">Smoky BBQ (Rich)</option>
+                <option value="spicy-cajun">Spicy Cajun (Hot)</option>
+                <option value="asian-ginger">Asian Ginger-Soy (Umami)</option>
+                <option value="mediterranean">Mediterranean (Oregano-Lemon)</option>
+                <option value="honey-mustard">Honey Mustard (Sweet-Tangy)</option>
+                <option value="custom">Custom (Build Your Own)</option>
+              </select>
+            </label>
+
+            <div class="pref-label spice-slider">
+              <span>Heat Level <span id="spiceValue">Medium</span></span>
+              <input type="range" name="spice" id="spiceRange" min="1" max="5" value="3">
+              <div class="spice-labels">
+                <span>Mild</span>
+                <span>Medium</span>
+                <span>Fiery</span>
+              </div>
+            </div>
+
+            <div class="pref-checkboxes" role="group" aria-label="Dietary preferences">
+              <label class="checkbox-option"><input type="checkbox" name="diet" value="gluten-free"> Gluten-Free</label>
+              <label class="checkbox-option"><input type="checkbox" name="diet" value="dairy-free"> Dairy-Free</label>
+              <label class="checkbox-option"><input type="checkbox" name="diet" value="low-sodium"> Low Sodium</label>
+              <label class="checkbox-option"><input type="checkbox" name="diet" value="keto"> Keto-Friendly</label>
+            </div>
+          </div>
+        </fieldset>
+      <fieldset class="builder-step" data-step="3">
+          <legend class="step-legend"><span class="step-number">3</span><span class="step-title-text">Cooking Method</span></legend>
+          
+          <p class="equip-note">Select your equipment — we'll tailor the technique</p>
+          
+          <div class="equip-grid" role="radiogroup" aria-label="Cooking equipment">
+            <label class="equip-card" data-value="gas-grill">
+              <input type="radio" name="equipment" value="gas-grill" checked>
+              <span class="equip-icon">🔥</span>
+              <span>Gas Grill</span>
+            </label>
+            <label class="equip-card" data-value="charcoal-grill">
+              <input type="radio" name="equipment" value="charcoal-grill">
+              <span class="equip-icon">🌋</span>
+              <span>Charcoal Grill</span>
+            </label>
+            <label class="equip-card" data-value="pellet-grill">
+              <input type="radio" name="equipment" value="pellet-grill">
+              <span class="equip-icon">🌲</span>
+              <span>Pellet Smoker</span>
+            </label>
+            <label class="equip-card" data-value="oven-broiler">
+              <input type="radio" name="equipment" value="oven-broiler">
+              <span class="equip-icon">🔥</span>
+              <span>Oven Broiler</span>
+            </label>
+            <label class="equip-card" data-value="cast-iron">
+              <input type="radio" name="equipment" value="cast-iron">
+              <span class="equip-icon">🍳</span>
+              <span>Cast Iron Skillet</span>
+            </label>
+            <label class="equip-card" data-value="air-fryer">
+              <input type="radio" name="equipment" value="air-fryer">
+              <span class="equip-icon">💨</span>
+              <span>Air Fryer</span>
+            </label>
+          </div>
+
+          <div class="pref-group" style="margin-top: var(--space-6);">
+            <label class="pref-label">
+              <span>Doneness Preference</span>
+              <select name="doneness" id="donenessSelect">
+                <option value="juicy" selected>Juicy (160°F breast / 175°F thigh)</option>
+                <option value="well-done">Well Done (165°F+)</option>
+                <option value="chef">Chef's Choice (Carryover cooking)</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="builder-step" data-step="4">
+          <legend class="step-legend"><span class="step-number">4</span><span class="step-title-text">Servings & Sides</span></legend>
+          
+          <div class="scaler-controls">
+            <label for="servingsSelect" class="section-title" style="margin-bottom: var(--space-3);">
+              <svg class="icon-sm" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              Number of Servings
+            </label>
+            <select id="servingsSelect" class="servings-select" aria-label="Number of servings">
+              <option value="1">1 serving</option>
+              <option value="2">2 servings</option>
+              <option value="3">3 servings</option>
+              <option value="4" selected>4 servings</option>
+              <option value="5">5 servings</option>
+              <option value="6">6 servings</option>
+              <option value="8">8 servings</option>
+              <option value="10">10 servings</option>
+              <option value="12">12 servings</option>
+            </select>
+            <span class="scaler-hint">Recipe scales automatically • Base recipe serves 4</span>
+          </div>
+
+          <div class="pref-group" style="margin-top: var(--space-6);">
+            <label class="pref-label">
+              <span>Suggested Sides</span>
+              <select name="sides" id="sidesSelect" multiple size="4" style="min-height: 120px;">
+                <option value="grilled-veg">Grilled Vegetables</option>
+                <option value="corn">Grilled Corn on the Cob</option>
+                <option value="potato-salad">Potato Salad</option>
+                <option value="coleslaw">Creamy Coleslaw</option>
+                <option value="baked-beans">Baked Beans</option>
+                <option value="mac-cheese">Mac & Cheese</option>
+                <option value="green-salad">Mixed Green Salad</option>
+                <option value="garlic-bread">Garlic Bread</option>
+                <option value="rice-pilaf">Herb Rice Pilaf</option>
+                <option value="watermelon">Watermelon Wedges</option>
+              </select>
+            </label>
+            <p style="font-size: var(--fs-sm); color: var(--color-text-muted);">Hold Ctrl/Cmd to select multiple</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="builder-step" data-step="5">
+          <legend class="step-legend"><span class="step-number">5</span><span class="step-title-text">Your Recipe</span></legend>
+          
+          <div class="stats-grid" id="recipeSummary">
+            <div class="stat-item">
+              <div class="stat-icon" aria-hidden="true">🍗</div>
+              <div class="stat-value" id="summaryCut">—</div>
+              <div class="stat-label">Cut</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon" aria-hidden="true">🌿</div>
+              <div class="stat-value" id="summaryFlavor">—</div>
+              <div class="stat-label">Flavor</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon" aria-hidden="true">🔥</div>
+              <div class="stat-value" id="summaryMethod">—</div>
+              <div class="stat-label">Method</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon" aria-hidden="true">👥</div>
+              <div class="stat-value" id="summaryServings">4</div>
+              <div class="stat-label">Servings</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon" aria-hidden="true">⏱️</div>
+              <div class="stat-value" id="summaryTime">—</div>
+              <div class="stat-label">Total Time</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon" aria-hidden="true">🌶️</div>
+              <div class="stat-value" id="summaryHeat">—</div>
+              <div class="stat-label">Heat</div>
+            </div>
+          </div>
+
+          <div style="margin-top: var(--space-6); padding: var(--space-4); background: var(--color-primary-light); border-radius: var(--radius-lg);">
+            <p style="margin: 0; font-size: var(--fs-sm); color: var(--color-text-muted);">
+              Your custom grilled chicken recipe is ready. Click "Generate Recipe" to see the complete ingredient list, step-by-step instructions, and interactive timers.
+            </p>
+          </div>
+        </fieldset>
+      </form>
+
+      <nav class="builder-nav" aria-label="Builder navigation">
+        <button type="button" class="btn btn-secondary" id="builderPrev" disabled>Previous</button>
+        <div class="builder-progress">
+          <span id="builderStepIndicator">Step 1 of 5</span>
+          <div class="progress-bar" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" aria-label="Builder progress">
+            <div class="progress-fill" id="builderProgressFill" style="width: 20%"></div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-primary" id="builderNext">Next</button>
+        <button type="submit" class="btn btn-submit" id="builderSubmit" style="display: none;">Generate Recipe</button>
+      </nav>
+    </div>
+  </dialog>
+
+  <main id="main-content"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
