@@ -41,4 +41,4 @@ Grilled Chicken/
 ```
 
 ## 👤 Author
-* **[Your Name]** – [GitHub Profile Link](https://github.com[your-username])
+* **Sudhishna** – [GitHub Profile Link](https://github.com[your-username])
