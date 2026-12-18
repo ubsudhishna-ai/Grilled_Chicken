@@ -1,27 +1,29 @@
 # Grilled_Chicken
 # Grilled Chicken 🍗
 
-[Add a short, 1–2 sentence description of your website here—for example: A responsive landing page for a restaurant/food blog featuring grilled chicken recipes, menus, and ordering info.]
+A responsive interactive recipe builder for custom grilled chicken meals. Choose a cut, flavor, cooking equipment, servings, dietary preferences, and sides, then generate a complete recipe with scaled ingredients and step timers.
 
 ## ✨ Features
-* [Feature 1, e.g., Responsive navigation bar and hero section]
-* [Feature 2, e.g., Interactive menu / recipe cards]
-* [Feature 3, e.g., Clean, mobile-friendly layout]
+* Full-screen five-step guided recipe builder with a progress indicator
+* Custom cut, flavor, heat, equipment, servings, dietary preferences, and sides
+* Scaled ingredient measurements and cooking instructions tailored to the selections
+* Copyable recipe card, interactive timers, cook mode, and a reset flow to build another recipe
+* Responsive, accessible layout for desktop and mobile
 
 ## 🛠️ Built With
 * **HTML5**
-* **CSS3** *(remove if not applicable)*
-* **JavaScript** *(remove if not applicable)*
+* **CSS3**
+* **JavaScript**
 
 ## 🚀 How to Run Locally
 
 1. **Clone the repository** (or download the project folder):
    ```bash
-   git clone https://github.com[your-username]/[your-repo-name].git
+   git clone https://github.com/ubsudhishna-ai/Grilled_Chicken.git
    ```
 2. **Navigate to the project folder:**
    ```bash
-   cd "Grilled Chicken"
+   cd "Grilled_Chicken"
    ```
 3. **Open in your browser:**
    * Double-click `index.html`, **or**
@@ -33,12 +35,12 @@
 
 ## 📁 Project Structure
 ```text
-Grilled Chicken/
+Grilled_Chicken/
 ├── index.html      # Main HTML file
-├── style.css       # Stylesheet (if applicable)
-├── script.js       # JavaScript functionality (if applicable)
+├── styles.css      # Stylesheet
+├── script.js       # Recipe builder and timer functionality
 └── README.md       # Project documentation
 ```
 
 ## 👤 Author
-* **Sudhishna** – [GitHub Profile Link](https://github.com[your-username])
+* **Sudhishna** – [GitHub Profile](https://github.com/ubsudhishna-ai)

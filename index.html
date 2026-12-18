@@ -21,12 +21,18 @@
     <div class="bg-grid"></div>
   </div>
 
-  <dialog id="builderModal" class="builder-modal" role="dialog" aria-labelledby="builder-title" aria-modal="true" open>
+  <dialog id="builderModal" class="builder-modal" role="dialog" aria-labelledby="builder-title" aria-modal="true">
     <div class="modal-content builder-content">
       <header class="builder-header">
         <div class="builder-logo" aria-hidden="true">🍗</div>
         <h2 id="builder-title">Build Your Perfect Chicken</h2>
         <p class="builder-subtitle">5 quick steps • Fully customized • Ready to grill</p>
+        <div class="builder-top-progress">
+          <span id="builderStepIndicator">Step 1 of 5</span>
+          <div class="progress-bar" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" aria-label="Builder progress">
+            <div class="progress-fill" id="builderProgressFill" style="width: 20%"></div>
+          </div>
+        </div>
       </header>
       
       <form id="recipeBuilderForm" class="builder-form">
@@ -120,8 +126,8 @@
             <label class="pref-label">
               <span>Doneness Preference</span>
               <select name="doneness" id="donenessSelect">
-                <option value="juicy" selected>Juicy (160°F breast / 175°F thigh)</option>
-                <option value="well-done">Well Done (165°F+)</option>
+                <option value="juicy" selected>Juicy (165°F minimum / 175°F thigh)</option>
+                <option value="well-done">Well Done (175°F+)</option>
                 <option value="chef">Chef's Choice (Carryover cooking)</option>
               </select>
             </label>
@@ -216,14 +222,8 @@
 
       <nav class="builder-nav" aria-label="Builder navigation">
         <button type="button" class="btn btn-secondary" id="builderPrev" disabled>Previous</button>
-        <div class="builder-progress">
-          <span id="builderStepIndicator">Step 1 of 5</span>
-          <div class="progress-bar" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" aria-label="Builder progress">
-            <div class="progress-fill" id="builderProgressFill" style="width: 20%"></div>
-          </div>
-        </div>
         <button type="button" class="btn btn-primary" id="builderNext">Next</button>
-        <button type="submit" class="btn btn-submit" id="builderSubmit" style="display: none;">Generate Recipe</button>
+        <button type="submit" form="recipeBuilderForm" class="btn btn-submit" id="builderSubmit" style="display: none;">Generate Recipe</button>
       </nav>
     </div>
   </dialog>
